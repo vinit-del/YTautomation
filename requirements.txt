@@ -1,0 +1,5 @@
+yt-dlp
+edge-tts
+google-genai
+python-dotenv
+streamlit
